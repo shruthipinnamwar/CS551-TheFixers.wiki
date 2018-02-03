@@ -1,6 +1,11 @@
 # Project Preproposal 
 
 ## Student-Life Game (Propel Program) Team 1
+### Pinnamwar, Shruthi -Classid 27 
+### Siddipeta, Bhargavi Reddy -Classid 37
+### Gurajada, Sai Priyanka - Classid 8
+### Koganti, Hemasree - Classid 11
+
 •	Motivation: As Propel students enjoy playing games, adding a gaming experience to Propel 
 
 •	Significance/Uniqueness: The game would be something that motivates students to do things that build autonomy, skills, sense of mastery.
