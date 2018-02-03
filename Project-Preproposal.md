@@ -1,6 +1,6 @@
 # Project Preproposal 
 
-## Student-Life Game (Propel Program)
+## Student-Life Game (Propel Program) Team 1
 •	Motivation: As Propel students enjoy playing games, adding a gaming experience to Propel 
 
 •	Significance/Uniqueness: The game would be something that motivates students to do things that build autonomy, skills, sense of mastery.
