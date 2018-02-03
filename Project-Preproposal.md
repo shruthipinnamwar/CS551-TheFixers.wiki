@@ -1,1 +1,11 @@
 # Project Preproposal 
+
+## Student-Life Game (Propel Program)
+•	Motivation: As Propel students enjoy playing games, adding a gaming experience to Propel 
+
+•	Significance/Uniqueness: The game would be something that motivates students to do things that build autonomy, skills, sense of mastery.
+
+•	Objectives: To make use of augmented reality and develop a game that encourages students to engage with campus life and with their communities. 
+
+•	System Features: Engaging students in On-Campus Activities like using the library, gym, eating in the cafeteria, going to Mind Body Connection, or going to talks, plays, or sporting events by Augmented Reality. 
+Students could register their participation in the app for Off-campus activities which may include volunteering, taking the bus, working, applying for jobs etc.
