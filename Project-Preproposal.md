@@ -9,3 +9,22 @@
 
 •	System Features: Engaging students in On-Campus Activities like using the library, gym, eating in the cafeteria, going to Mind Body Connection, or going to talks, plays, or sporting events by Augmented Reality. 
 Students could register their participation in the app for Off-campus activities which may include volunteering, taking the bus, working, applying for jobs etc.
+
+# Project Report
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/pp1.PNG)
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/pp2.PNG)
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/pp3.PNG)
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/pp4.PNG)
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/pp5.PNG)
