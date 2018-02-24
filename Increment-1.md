@@ -1,3 +1,55 @@
+Shruthi Pinnamwar
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off1.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off2.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off3.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off4.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off5.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off6.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off7.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off8.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off9.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off10.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off11.PNG)
+
+***
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off12.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off13.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off14.PNG)
+
+***
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off15.PNG)
+
+***
+
+
 Bhargavi Reddy Siddipeta
 
 Aim for Increment 1 is to develop an application with augmented reality
