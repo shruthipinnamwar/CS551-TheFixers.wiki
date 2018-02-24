@@ -1,5 +1,37 @@
-Shruthi Pinnamwar
+# Shruthi Pinnamwar
+# Implementation : On Campus activity
+## Created 3d game objects in augmented reality
+## Access phone’s gps location
+## Getting permission’s from phone like device locations and gallery
+## Placing an object at a particular location
+## Scripting for user’s  proximity to show the target image
+## Accesing phone’s sensor’s like gyroscope.
+## Giving rotation movement to 3d objects in augmented world
+## Scripting in C# for game object
+## Scripting for device's location services
+References : [here](https://docs.unity3d.com/Manual/index.html) and 
 
+***
+## Without the device location on only one object is displayed
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-02-23%20at%207.04.43%20PM.jpeg)
+***
+## When the device loaction's service is on, But the target is far away
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-02-23%20at%207.04.44%20PM%20(1).jpeg)
+
+***
+## When the user reaches the location,there are 2 images displayed.
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-02-23%20at%207.04.44%20PM%20(2).jpeg)
+
+
+
+## Implementation : Off Campus activity
+### Created Off Campus Activity interface for Propel Students
+###  User can upload photos, videos as part of his off Campus activities
+###  User can select files from his device,facebook,instagram,dropbox,google drive etc
+###  Consumed File stack api to achieve this
+###  Saved the uploaded files to cloud storage and displayed the url in log
+
+References : [File stack](https://www.filestack.com/docs) and [github](https://github.com/filestack/filestack-android)
 ***
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off1.PNG)
