@@ -21,6 +21,7 @@ AIM: Develop android application for Login and registration
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Login.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/facebook.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/gmail.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/gmailLogin.PNG)
 
 2)New user can register through the registration page.
 
@@ -30,3 +31,5 @@ AIM: Develop android application for Login and registration
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/menu.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/menu_1.PNG)
+
+References: GoogleAPI,FaceBook API, Android Developers,Youtube
