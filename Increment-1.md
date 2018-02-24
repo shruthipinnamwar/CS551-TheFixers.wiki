@@ -1,16 +1,16 @@
 # Shruthi Pinnamwar
 # Implementation : On Campus activity
-## Created 3d game objects in augmented reality
-## Access phone’s gps location
-## Getting permission’s from phone like device locations and gallery
-## Placing an object at a particular location
-## Scripting for user’s  proximity to show the target image
-## Accesing phone’s sensor’s like gyroscope.
-## Giving rotation movement to 3d objects in augmented world
-## Scripting in C# for game object
-## Scripting for device's location services
-References : [here](https://docs.unity3d.com/Manual/index.html) and 
-
+### Created 3d game objects in augmented reality
+### Access phone’s gps location
+### Getting permission’s from phone like device locations and gallery
+### Placing an object at a particular location
+### Scripting for user’s  proximity to show the target image
+### Accesing phone’s sensor’s like gyroscope.
+### Giving rotation movement to 3d objects in augmented world
+### Scripting in C# for game object
+### Scripting for device's location services
+# References : [here](https://docs.unity3d.com/Manual/index.html) and 
+# Code Snippets : [Target Loaction](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Source/Propel/AugmentedScript.cs) and [Ball Script](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Source/Propel/BallScript.cs) and [Pacman Script](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Source/Propel/pacmanscript.cs)
 ***
 ## Without the device location on only one object is displayed
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-02-23%20at%207.04.43%20PM.jpeg)
