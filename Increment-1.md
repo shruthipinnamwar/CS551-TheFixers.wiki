@@ -1,4 +1,4 @@
-# Shruthi Pinnamwar
+# Shruthi Pinnamwar Class Id 27
 # Implementation : On Campus activity
 ### Created 3d game objects in augmented reality
 ### Access phone’s gps location
