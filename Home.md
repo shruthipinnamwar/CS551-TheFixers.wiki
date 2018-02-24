@@ -19,4 +19,5 @@ STEPS:
 2. Create a new project in Unity with AR camera,provide appropriate license key and a 3D image of any choice.
 3. Positioned camera, 3D object at appropriate angles, also gave a rotation motion to the object.
 4. Created a image target in Vuforia and downloaded the respective database.
-5. Completed all the necessary settings in order to view the 3D object in augmented reality
+5. Completed all the necessary settings in order to view the 3D object in augmented reality.
+6. Finally build and run the app on android mobile 
