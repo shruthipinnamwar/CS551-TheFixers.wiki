@@ -4,6 +4,39 @@ Increment 2
 # Team 1-1
 
 # Objective: Implementing Location based maps for the project using Mapbox sdk on Unity
+# Description: Showing the user's location on umkc map and tracking his location with the help of MapBox sdk packages in unity and loading it into the scene
+## 1.Installed MapBox sdk for Unity
+## 2.Signed up for MapBox SDK and Created Access Tokens
+## 3. In the Mapbox studio created a custom map "My Map" for our requirements
+## 4.Changed the Focus, Road colors, Buildings, Water Bridges, Waterway, Road majors, Minors etc to customized colors
+## 5. Installed Mapbox in Unity and dowloaded related packages 
+## 6. Installed the custom build map into my unity project 
+## 7. Downloaded a 3d model (pikachu as of now) and placed it in the scene
+## 8. Added Immediate position with location and Rotate with location scripts to the 3d object
+
+# Steps:
+## 1.Installed MapBox sdk for Unity
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox1.PNG)
+## 2.Signed up for MapBox SDK and Created Access Tokens
+## 5. Installed Mapbox in Unity and dowloaded related packages 
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox2.PNG)
+## 3. In the Mapbox studio created a custom map "My Map" for our requirements
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox3.PNG)
+## 4.Changed the Focus, Road colors, Buildings, Water Bridges, Waterway, Road majors, Minors etc to customized colors
+## 6. Installed the custom build map into my unity project 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox4.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox5.PNG)
+ Downloaded a 3d model (pikachu as of now) and placed it in the scene
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox6.PNG)
+Added Immediate position with location script to the 3d Object
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox7.PNG)
+Rotate with location scripts to the 3d object
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox8.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox9.PNG)
+
 
 
 
