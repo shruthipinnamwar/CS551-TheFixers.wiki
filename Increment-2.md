@@ -13,7 +13,7 @@ Increment 2
 ## 6. Installed the custom build map into my unity project 
 ## 7. Downloaded a 3d model (pikachu as of now) and placed it in the scene
 ## 8. Added Immediate position with location and Rotate with location scripts to the 3d object
-
+## 9. Deployed the application into an android Device
 # Steps:
 ## 1.Installed MapBox sdk for Unity
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox1.PNG)
@@ -40,7 +40,9 @@ Rotate with location scripts to the 3d object
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox9.PNG)
 
 Result:
-# The Image below shows a customized map zoomed to UMKC campus. The 3D object moves on the map based on his location
+# The Image below shows a customized map in an android device which is  zoomed to UMKC campus. The 3D object moves on the map based on his location.
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-03-09%20at%2011.59.58%20AM.jpeg)
+
+
 
