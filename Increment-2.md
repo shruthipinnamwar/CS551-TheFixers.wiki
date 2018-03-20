@@ -46,6 +46,8 @@ Library Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
 
+
+Sign In and Sign Out Activity
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
 
 ## UserStory:
