@@ -50,6 +50,8 @@ Library Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/UserStory.PNG)
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
+
 ## Implementation Using android code
 
 Created a multiple-choice quiz under Off Campus activity.
@@ -76,7 +78,7 @@ This activity is performed in library where in the user is asked to search and f
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library.jpg)
 
 
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
+
 
 Unit Test Cases:
 
@@ -85,5 +87,4 @@ Login and Registration Unit Test Case
 
 Off-Campus activity Unit Test Case
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quiz%20test%20cases.png)
-
 
