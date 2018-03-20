@@ -34,7 +34,7 @@ Wireframe for Offline Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
 
-##Implementation Using android code
+## Implementation Using android code
 
 Created a multiple-choice quiz under Off Campus activity.
 
