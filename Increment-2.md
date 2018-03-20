@@ -39,7 +39,7 @@ Rotate with location scripts to the 3d object
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox8.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/mapbox9.PNG)
 
-Result:
+# Result:
 # The Image below shows a customized map in an android device which is  zoomed to UMKC campus. The 3D object moves on the map based on his location.
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/WhatsApp%20Image%202018-03-09%20at%2011.59.58%20AM.jpeg)
