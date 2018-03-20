@@ -61,6 +61,8 @@ STEPS :
 4.	Select an option for the questions displayed and submit the answer.
 5.	Statistical score is displayed after time out.
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/QuizPlay.png)
+
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/QuizQuestion.png)
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/statistics.png)
@@ -73,9 +75,6 @@ This activity is performed in library where in the user is asked to search and f
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library.jpg)
 
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/QuizPlay.png)
-
-
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
 
@@ -86,6 +85,5 @@ Login and Registration Unit Test Case
 
 Off-Campus activity Unit Test Case
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quiz%20test%20cases.png)
-
 
 
