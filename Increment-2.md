@@ -30,9 +30,25 @@ Class Id : 8
 
 Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for Overall project Activity,Unit test cases design,Unit testing of Application
 
-Wireframe for Offline Activity
+## Use case Design
+
+Overall Activity
+
+Off campus Activity
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OnlineQuizUsecase.png)
+
+Library Activity
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/oncampus%20library.PNG)
+
+## Wireframe for Offline Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
+
+## UserStory:
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/UserStory.PNG)
 
 ## Implementation Using android code
 
@@ -45,7 +61,7 @@ STEPS :
 4.	Select an option for the questions displayed and submit the answer.
 5.	Statistical score is displayed after time out.
 
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OnlineQuizUsecase.png)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/QuizQuestion.png)
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/statistics.png)
 
@@ -54,6 +70,8 @@ OnCampus Library activity:
 
 
 This activity is performed in library where in the user is asked to search and find a book in the library. If found he needs to open this application to see a 3D avatar moving over the book in Augmented Reality. User must then take a snapshot and submit it. Propel teachers are supposed to validate the image from database and allocate points to the users accordingly.
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library.jpg)
 
 
 
