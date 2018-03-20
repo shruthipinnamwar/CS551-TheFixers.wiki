@@ -46,11 +46,13 @@ Library Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
+
 ## UserStory:
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/UserStory.PNG)
 
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
+
 
 ## Implementation Using android code
 
@@ -87,4 +89,3 @@ Login and Registration Unit Test Case
 
 Off-Campus activity Unit Test Case
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quiz%20test%20cases.png)
-
