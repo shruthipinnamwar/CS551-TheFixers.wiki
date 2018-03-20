@@ -75,15 +75,17 @@ This activity is performed in library where in the user is asked to search and f
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/QuizPlay.png)
 
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quiz%20test%20cases.png)
+
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
 
+Unit Test Cases:
+
+Login and Registration Unit Test Case
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Login%20and%20registration%20Test%20cases.png)
 
-
-
-
+Off-Campus activity Unit Test Case
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quiz%20test%20cases.png)
 
 
 
