@@ -33,10 +33,7 @@ Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for
 ##Implementation Using android code
 
 Created a multiple-choice quiz under Off Campus activity.
-The activity allows the logged in user to choose any category to take a quiz
-Eg : books, mathematics, inventions, currency etc.
 
-Each category has its own set of questions and options and score is displayed after time out.
 STEPS :
 1.	Login with credentials
 2.	Choose quiz under Off Campus activity.
