@@ -8,11 +8,11 @@ Increment 2
 
 Name: Bhargavi Siddipeta
 
-Mail Id: @mail.umkc.edu
+Mail Id: bs349@mail.umkc.edu
 
-Class Id : 
+Class Id : 37
 
-Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for Library Activity,user stories and unit testing the application
+Contribution: on campus-Library Activity, Multiple choice quiz Implementation, Creating Use case Diagram for Library Activity,user stories and unit testing the application
 
 Name: Hemasree Koganti
 
@@ -24,11 +24,15 @@ Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for
 
 Name: Sai Priyanka Gurajada
 
-Mail Id: @mail.umkc.edu
+Mail Id: sgpyv@mail.umkc.edu
 
 Class Id : 8
 
 Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for Overall project Activity,Unit test cases design,Unit testing of Application
+
+Wireframe for Offline Activity
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
 
 ##Implementation Using android code
 
@@ -38,14 +42,18 @@ STEPS :
 1.	Login with credentials
 2.	Choose quiz under Off Campus activity.
 3.	Choose quiz category and click play button
-4.	Select an option for the questions displayed.
+4.	Select an option for the questions displayed and submit the answer.
 5.	Statistical score is displayed after time out.
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OnlineQuizUsecase.png)
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/statistics.png)
 
 
 OnCampus Library activity:
 
 
-This activity is performed in library where in the user is asked to search and find a book in the library. If found he needs to open this application to see a 3d avatar moving over the book in Augmented Reality. User must then take a snapshot and submit it. Propel teachers are supposed to validate the image from database and allocate points to the users accordingly.
+This activity is performed in library where in the user is asked to search and find a book in the library. If found he needs to open this application to see a 3D avatar moving over the book in Augmented Reality. User must then take a snapshot and submit it. Propel teachers are supposed to validate the image from database and allocate points to the users accordingly.
 
 
 
