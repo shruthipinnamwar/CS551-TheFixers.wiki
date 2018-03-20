@@ -34,6 +34,8 @@ Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for
 
 Overall Activity
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
+
 Off campus Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OnlineQuizUsecase.png)
@@ -46,14 +48,9 @@ Library Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/wireframes.PNG)
 
-
-Sign In and Sign Out Activity
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
-
 ## UserStory:
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/UserStory.PNG)
-
 
 
 ## Implementation Using android code
