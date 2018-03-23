@@ -58,33 +58,33 @@ Contribution: on campus-Library Activity, Multiple choice quiz Implementation, C
 
 ## Library Activity
 
-	This feature is developed using marker based augmented reality.The marker tracking allows the use of a digital image to identify optical squares or markers and gauge their relative orientation to the camera itself.
-This activity lets propel students to engage in an on campus activity.For library activity,after logining and choose this option student would be asked to find a particular book in any of the UMKC's libraries. When he finds it and open the app, a 3D avatar with a motion pops up on the book,here book is used as a marker.
-Depending on the activity he will be alloted score accordingly.
+	## This feature is developed using marker based augmented reality.The marker tracking allows the use of a digital image to identify optical squares or markers and gauge their relative orientation to the camera itself.
+
+## This activity lets propel students to engage in an on campus activity. For library activity,after logining and choose this option student would be asked to find a particular book in any of the UMKC's libraries. When he finds it and open the app, a 3D avatar with a motion pops up on the book,here book is used as a marker. Depending on the activity he will be alloted score accordingly.
 
 ## Steps followed to achieve this goal:
 
-1. Install Unity 3D, vuforia SDK for augmented reality support after registration.
+### 1. Install Unity 3D, vuforia SDK for augmented reality support after registration.
 
-2. Create a new project in Unity
+### 2. Create a new project in Unity
 
-3. Import the vuforia package into newly created unity project.
+### 3. Import the vuforia package into newly created unity project.
 
-4. On vuforia website, create an app to get a license key.
+### 4. On vuforia website, create an app to get a license key.
 
-5. Delete the main camera and add AR camera. Set the above license key to App license key on Vuforia settings.
+### 5. Delete the main camera and add AR camera. Set the above license key to App license key on Vuforia settings.
 
-6. On Vuforia,Target manager create a database, add target using an image as a marker,download the database using unity editor and import the same on unity.
+### 6. On Vuforia,Target manager create a database, add target using an image as a marker,download the database using unity editor and import the same on unity.
 
-7. Drag and drop Image target as a child of AR camera and set the database,Image market accordingly
+### 7. Drag and drop Image target as a child of AR camera and set the database,Image market accordingly
 
-8. Use any 3D image of your choice,import it.Add the same under Image target.
+### 8. Use any 3D image of your choice,import it.Add the same under Image target.
 
-9. Add animations of your choice to the image.Save the scene.
+### 9. Add animations of your choice to the image.Save the scene.
 
-10. On Build settings,set the platform to android,add open scenes to build and run.
+### 10. On Build settings,set the platform to android,add open scenes to build and run.
 
-11. It generates a apk a file,copy it to the android device and check the result or can check it in debug mode on the android device.
+### 11. It generates a apk a file,copy it to the android device and check the result or can check it in debug mode on the android device.
 
 
 
