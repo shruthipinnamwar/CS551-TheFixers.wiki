@@ -127,6 +127,30 @@ Class Id : 8
 
 Contribution: Multiple choice quiz Implementation, Creating Use case Diagram for Overall project Activity,Unit test cases design,Unit testing of Application
 
+
+## Multiple Choice Quiz
+
+This feature allows the propel to take multiple choice quiz as part of Off Campus activity from anywhere.After logging in,if the student wants to a take quiz, some bunch of questions from different categories are displayed on the screen, He has to complete the quiz in the given time frame.After the time is out,his total score is displayed on the screen.
+
+### Implementation
+
+
+1. Create a new application on android studio with an empty activity.
+
+2. Use Relative layout to hold the score.
+
+3. Made changes to the look and feel of the screen in activity_main.xml
+
+4. Placed questions, answer choices and the correct options in an array in a .java file.
+
+5. Multiple methods to return questions,options and the selected option are implemented.
+
+6. Timer is implemented to take the quiz,after the time is out user can no more take any questions.
+
+7. In MainActivity.java score is computed and the end statistics are displayed on the screen
+
+
+
 ## Use case Design
 
 Overall Activity
