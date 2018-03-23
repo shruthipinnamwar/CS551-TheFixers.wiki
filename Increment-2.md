@@ -151,17 +151,17 @@ This feature allows the propel to take multiple choice quiz as part of Off Campu
 
 
 
-## Use case Design
+# Use case Design
 
-Overall Activity
+## Overall Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OverallQuizusecase.png)
 
-Off campus Activity
+## Off campus Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/OnlineQuizUsecase.png)
 
-Library Activity
+## Library Activity
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/oncampus%20library.PNG)
 
@@ -174,9 +174,7 @@ Library Activity
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/UserStory.PNG)
 
 
-## Implementation Using android code
-
-Created a multiple-choice quiz under Off Campus activity.
+## Steps to take multiple-choice quiz under Off Campus activity.
 
 STEPS :
 1.	Login with credentials
@@ -191,13 +189,6 @@ STEPS :
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/statistics.png)
 
-
-OnCampus Library activity:
-
-
-This activity is performed in library where in the user is asked to search and find a book in the library. If found he needs to open this application to see a 3D avatar moving over the book in Augmented Reality. User must then take a snapshot and submit it. Propel teachers are supposed to validate the image from database and allocate points to the users accordingly.
-
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library.jpg)
 
 
 
