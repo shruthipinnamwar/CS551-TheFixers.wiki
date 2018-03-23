@@ -101,6 +101,7 @@ This activity lets propel students to engage in an on campus activity. For libra
 
 11. It generates a apk a file,copy it to the android device and check the result or can check it in debug mode on the android device.
 
+## Result:
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/6.png)
 
