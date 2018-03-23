@@ -66,6 +66,9 @@ This activity lets propel students to engage in an on campus activity. For libra
 
 1. Install Unity 3D, vuforia SDK for augmented reality support after registration.
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/1.PNG)
+
+
 2. Create a new project in Unity
 
 3. Import the vuforia package into newly created unity project.
@@ -74,18 +77,34 @@ This activity lets propel students to engage in an on campus activity. For libra
 
 5. Delete the main camera and add AR camera. Set the above license key to App license key on Vuforia settings.
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/3.PNG)
+
 6. On Vuforia,Target manager create a database, add target using an image as a marker,download the database using unity editor and import the same on unity.
+
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/2.PNG)
+
 
 7. Drag and drop Image target as a child of AR camera and set the database,Image market accordingly
 
 8. Use any 3D image of your choice,import it.Add the same under Image target.
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/4.PNG)
+
 9. Add animations of your choice to the image.Save the scene.
+
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/5.PNG)
+
 
 10. On Build settings,set the platform to android,add open scenes to build and run.
 
 11. It generates a apk a file,copy it to the android device and check the result or can check it in debug mode on the android device.
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/6.PNG)
+
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/library%20activity/library.jpg)
 
 
 
