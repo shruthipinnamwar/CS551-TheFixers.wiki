@@ -58,11 +58,11 @@ Contribution: on campus-Library Activity, Multiple choice quiz Implementation, C
 
 ## Library Activity
 
-## This feature is developed using marker based augmented reality.The marker tracking allows the use of a digital image to identify optical squares or markers and gauge their relative orientation to the camera itself.
+This feature is developed using marker based augmented reality.The marker tracking allows the use of a digital image to identify optical squares or markers and gauge their relative orientation to the camera itself.
 
-## This activity lets propel students to engage in an on campus activity. For library activity,after logining and choose this option student would be asked to find a particular book in any of the UMKC's libraries. When he finds it and open the app, a 3D avatar with a motion pops up on the book,here book is used as a marker. Depending on the activity he will be alloted score accordingly.
+This activity lets propel students to engage in an on campus activity. For library activity,after logining and choose this option student would be asked to find a particular book in any of the UMKC's libraries. When he finds it and open the app, a 3D avatar with a motion pops up on the book,here book is used as a marker. Depending on the activity he will be alloted score accordingly.
 
-## Steps followed to achieve this goal:
+### Steps followed to achieve this goal:
 
 1. Install Unity 3D, vuforia SDK for augmented reality support after registration.
 
@@ -85,6 +85,7 @@ Contribution: on campus-Library Activity, Multiple choice quiz Implementation, C
 10. On Build settings,set the platform to android,add open scenes to build and run.
 
 11. It generates a apk a file,copy it to the android device and check the result or can check it in debug mode on the android device.
+
 
 
 
