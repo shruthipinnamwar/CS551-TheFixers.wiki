@@ -19,6 +19,12 @@ Increment 3
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture18.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture19.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture20.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture21.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture22.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture23.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture24.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture25.PNG)
+
 
 
 
