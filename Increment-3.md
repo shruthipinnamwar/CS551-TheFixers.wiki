@@ -43,9 +43,7 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture26.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture28.PNG)![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture29.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f6.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f7.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f8.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f9.PNG)
+
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f10.PNG)
 
 # Bhargavi Reddy Siddipeta, Hemasree Koganti, Sai Priyanka Gurajada
