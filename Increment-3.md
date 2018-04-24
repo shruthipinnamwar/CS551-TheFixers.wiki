@@ -72,13 +72,13 @@ This overall functionality is implemented using SQLite database where in we have
 
 In the Question.java file, all the questions from respective category.java file are displayed to the screen so that student can continue playing the quiz game. Also, the validation for each question if the chosen option is right or wrong is done here. The result variable holds the score for each correct option that the student has chosen. Finally, after the time is out score is returned to Result.java which displays the total score and insight on his performance. Scoreboard.java displays the score in category wise.
 
-https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(1).jpeg
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(1).jpeg)
 
-https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(2).jpeg
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(2).jpeg)
 
-https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(3).jpeg
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(3).jpeg)
 
-https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(4).jpeg
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/quiz1%20(4).jpeg)
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Quest_reading.PNG)
 
