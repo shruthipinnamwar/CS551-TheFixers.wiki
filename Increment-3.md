@@ -1,10 +1,22 @@
-Increment 3
+# Increment 3:
+## Project Source Code : [https://github.com/shruthipinnamwar/CS551-TheFixers/tree/master/source_main/filestack-android-master](https://github.com/shruthipinnamwar/CS551-TheFixers/tree/master/source_main/filestack-android-master)
+
+
+# Firebase Authentication
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture1.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture2.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture3.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture4.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f1.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f2.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f3.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f4.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f5.PNG)
+# Score Dashboard
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture5.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture6.PNG)
+
+# On Campus
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture7.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture8.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture9.PNG)
@@ -25,28 +37,12 @@ Increment 3
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture24.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture25.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture26.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f1.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f2.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f3.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f4.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f5.PNG)
+
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f6.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f7.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f8.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f9.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f10.PNG)
-
-Bhargavi Reddy Siddipeta,Hemasree Koganti, Sai Priyanka Gurajada
-
-After the student logs in to the application, he has a choice to choose between OnCampus and OffCampus activities. If the student wants to play a quiz, he has to choose the offCampus activity which will take him to the quiz application. The student is provided with different topics /categories to take quiz on. Some of the categories are GK, Math’s, Books etc. On selecting his favorite category he is allowed to answer as many questions he can in a minute. He can play the quiz on any category but one at a time.
-
-After the timer is out, for that particular category score is displayed on the screen with a remark of his performance like Excellent, Average, Poor.  
-Student has also the option to look at his overall statistics( score from each category) on all the categories that are available on the quiz. In this way student can know on what topic  they excel and on what topic they need improvement.
-
-This overall functionality is implemented using SQLite database where in we have created an internal db file for each of the category say Books.db, Maths.db inside an android application. Inside each db file we have created a table which has a set of questions and options. For each database file we have created a respective java file such as Books.java, Maths.java which helps in reading the table content from the db file and return the same to Question.Java file. 
-
-In the Question.java file, all the questions from respective category.java file are displayed to the screen so that student can continue playing the quiz game. Also, the validation for each question if the chosen option is right or wrong is done here. The result variable holds the score for each correct option that the student has chosen. Finally, after the time is out score is returned to Result.java which displays the total score and insight on his performance. Scoreboard.java displays the score in category wise.
-
 
 
 
