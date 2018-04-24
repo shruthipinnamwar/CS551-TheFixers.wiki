@@ -84,6 +84,11 @@ In the Question.java file, all the questions from respective category.java file 
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/ques_shuffle_code.PNG)
 
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/45031b3b-427d-40d5-9c65-310d6c81e83f.JPG)
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/6e04d549-1ab4-4456-8aea-cbce3079369f.JPG)
+
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/86677e17-3d2b-4edc-980d-37b85a4d7d6d.JPG)
 
 
 
