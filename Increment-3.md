@@ -20,7 +20,7 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture7.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture8.PNG)
 # Off Campus
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture9.PNG)
+
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture10.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture20.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture21.PNG)
@@ -36,6 +36,9 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture15.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture16.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture17.PNG)
+# Off Campus Actions node in Firebase
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f6.PNG)
+
 # Location
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture18.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture19.PNG)
