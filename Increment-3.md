@@ -1,4 +1,12 @@
 # Increment 3:
+Introduction 
+### Project involves building a gaming application to Propel students on Campus that can be used on an Android phone to encourage propel students to engage with campus life and with their communities along with their course work.
+# Objective
+### The overall objective is to make use of augmented reality and develop a game that encourages students to engage with campus life and with their communities.
+### The specific objectives and features include building an Android app to engage students in On-campus Activities like using library, gym, eating at the cafeteria and few other activities using augmented reality. Students could register their participation in the app for Off-campus activities which may include volunteering, taking the bus, working, applying for jobs.
+### The significance of the app is the usage of google maps in augmented reality for  On-campus activities. When the user sign in to the game, his goal for the corresponding day displays on the user’s  screen. When he accepts the challenge, his latitude and longitude coordinates are detected by the application. If the targeted destination coordinates matches with the user’s coordinates, he is eligible for next level.
+
+
 ## Project Source Code : [https://github.com/shruthipinnamwar/CS551-TheFixers/tree/master/source_main/filestack-android-master](https://github.com/shruthipinnamwar/CS551-TheFixers/tree/master/source_main/filestack-android-master)
 
 
@@ -48,6 +56,8 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f6.PNG)
 # Rules for all DB nodes
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f10.PNG)
+
+# References: https://app.pluralsight.com/library/courses/android-firebase-database-cloud-storage/table-of-contents
 
 # Bhargavi Reddy Siddipeta, Hemasree Koganti, Sai Priyanka Gurajada
 
