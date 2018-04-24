@@ -19,8 +19,10 @@
 # On Campus
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture7.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture8.PNG)
+# Off Campus
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture9.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture10.PNG)
+# Account Settings
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture11.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture12.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture13.PNG)
