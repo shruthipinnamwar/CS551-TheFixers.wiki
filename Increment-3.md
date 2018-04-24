@@ -22,6 +22,12 @@
 # Off Campus
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture9.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture10.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture20.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture21.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture22.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture23.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture24.PNG)
+![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture25.PNG)
 # Account Settings
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture11.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture12.PNG)
@@ -30,14 +36,10 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture15.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture16.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture17.PNG)
+# Location
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture18.PNG)
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture19.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture20.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture21.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture22.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture23.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture24.PNG)
-![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture25.PNG)
+
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/Capture26.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/f6.PNG)
